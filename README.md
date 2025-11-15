@@ -1,0 +1,2 @@
+# Bernoulli-Inspired-Analysis-of-Neural-Information-Propagation
+A NeuroAI project using Bernoulli-inspired fluid-flow analogy to explore how information moves through neural networks. The signal strength in the NN is defined as the "pressure" from Bernoulli's equation, the speed of information propagation as the "flow speed of fluid" and, the activation level as the "opening and closing of valves".
